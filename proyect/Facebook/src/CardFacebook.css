@@ -1,0 +1,245 @@
+/* Contenedor principal del post */
+.card-facebook-post {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+
+.card-facebook-post:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Header con información del usuario */
+.card-facebook-post__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+}
+
+.card-facebook-post__user-detail {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+/* Avatar */
+.Avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.Avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Información del usuario */
+.UserInfo {
+    display: flex;
+    flex-direction:column;
+    gap: 1px;
+    flex: 1;
+}
+
+.UserInfo__header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.UserInfo__name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #050505;
+    line-height: 1.2;
+}
+
+.UserInfo__username {
+    font-size: 13px;
+    color: #65676b;
+    line-height: 1.2;
+}
+
+/* Botón de Follow */
+.Buttong {
+    display: flex;
+    align-items: center;
+}
+
+.Buttong__button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    width: fit-content;
+}
+
+/* Iconos de mundo y hora */
+.CardFacebook-iconos {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+    font-size: 12px;
+    color: #65676b;
+}
+
+.CardFacebook-iconos span {
+    font-size: 12px;
+    color: #65676b;
+}
+
+/* Botón de menú (tres puntos) */
+.card-facebook-post__menu-button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #65676b;
+    transition: background-color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.card-facebook-post__menu-button:hover {
+    background-color: #f0f2f5;
+}
+
+.card-facebook-post__menu-button:active {
+    background-color: #e4e6eb;
+}
+
+.Buttong__button--follow {
+    background-color: #1877f2;
+    color: #ffffff;
+}
+
+.Buttong__button--follow:hover {
+    background-color: #166fe5;
+}
+
+.Buttong__button--follow:active {
+    background-color: #1565d1;
+    transform: scale(0.98);
+}
+
+.Buttong__button--following {
+    background-color: #e4e6eb;
+    color: #050505;
+}
+
+.Buttong__button--following:hover {
+    background-color: #d8dadf;
+}
+
+.Buttong__button--following:active {
+    background-color: #ccced2;
+    transform: scale(0.98);
+}
+
+/* Texto del post */
+.card-facebook-post__text {
+    padding: 0 16px 12px 16px;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.3333;
+    color: #050505;
+    word-wrap: break-word;
+}
+
+/* Imagen del post */
+.card-facebook-post__image {
+    width: 100%;
+    max-height: 500px;
+    overflow: hidden;
+    background-color: #f0f2f5;
+}
+
+.card-facebook-post__image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Botones de acción (Like, Comentar, Compartir) */
+.card-facebook-post__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 8px 0;
+    border-top: 1px solid #e4e6eb;
+    margin: 0 16px;
+}
+
+.card-facebook-post__action-button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: none;
+    background: transparent;
+    color: #65676b;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    font-family: inherit;
+}
+
+.card-facebook-post__action-button:hover {
+    background-color: #f0f2f5;
+}
+
+.card-facebook-post__action-button:active {
+    background-color: #e4e6eb;
+    transform: scale(0.98);
+}
+
+.card-facebook-post__action-button span {
+    font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-facebook-post__header {
+        padding: 10px 12px;
+    }
+    
+    .card-facebook-post__text {
+        padding: 0 12px 10px 12px;
+        font-size: 14px;
+    }
+    
+    .card-facebook-post__actions {
+        margin: 0 12px;
+    }
+    
+    .card-facebook-post__action-button {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+}
